@@ -1,0 +1,1 @@
+// UserController.java stub for user-service service

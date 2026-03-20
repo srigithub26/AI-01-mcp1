@@ -1,0 +1,1 @@
+// controller/AuthController.java stub for auth-service service

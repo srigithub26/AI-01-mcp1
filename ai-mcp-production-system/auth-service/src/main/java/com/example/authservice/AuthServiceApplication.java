@@ -1,0 +1,1 @@
+// AuthServiceApplication.java stub for auth-service service

@@ -1,0 +1,1 @@
+// Dockerfile stub for order-service service

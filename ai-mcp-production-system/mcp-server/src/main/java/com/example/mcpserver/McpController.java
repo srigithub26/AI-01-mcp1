@@ -1,0 +1,1 @@
+// McpController.java stub for mcp-server service

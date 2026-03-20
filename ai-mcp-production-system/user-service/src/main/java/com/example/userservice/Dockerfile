@@ -1,0 +1,1 @@
+// Dockerfile stub for user-service service
